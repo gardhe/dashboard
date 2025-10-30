@@ -1,0 +1,11 @@
+Task ID,Task Name,On Critical Path
+1.1,Requirements Analysis & Planning,Yes
+1.2,UI Mockups & Wireframe Design,Yes
+1.3,Tech Stack Finalization,Yes
+2.1,Static UI Layout with Tailwind,Yes
+2.3,Product Detail Page + Cart Integration,Yes
+2.4,User Authentication UI,Yes
+3.6,Postman API Testing,Yes
+4.1,Final Testing & UI Polish,Yes
+4.2,Documentation & Code Cleanup,Yes
+4.3,Deployment to Production,Yes

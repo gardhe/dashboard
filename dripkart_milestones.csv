@@ -1,0 +1,7 @@
+Milestone,Date,Description
+M1: Static Frontend UI Ready,2025-08-15,Complete static UI layout
+M2: Functional Frontend Complete,2025-08-31,"User login, Product details, Cart functional"
+M3: Backend APIs Ready,2025-09-13,Backend APIs with database integration
+M4: Auth & Cart Integration Done,2025-09-28,Complete authentication and cart integration
+M5: Documentation Complete,2025-10-09,All project documentation ready
+M6: Final Submission & Demo,2025-10-17,Project ready for final submission

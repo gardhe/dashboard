@@ -1,0 +1,17 @@
+Task ID,Task Name,Assigned Resources
+1.1,Requirements Analysis & Planning,"Krushna Gardhe, Aditya Bharate"
+1.2,UI Mockups & Wireframe Design,Aditya Bharate
+1.3,Tech Stack Finalization,"Krushna Gardhe, Aditya Bharate"
+2.1,Static UI Layout with Tailwind,Aditya Bharate
+2.2,Homepage + Product Cards Display,"Krushna Gardhe, Aditya Bharate"
+2.3,Product Detail Page + Cart Integration,"Krushna Gardhe, Aditya Bharate"
+2.4,User Authentication UI,Aditya Bharate
+3.1,Express Server Setup,Krushna Gardhe
+3.2,MongoDB Connection Setup,"Krushna Gardhe, Aditya Bharate"
+3.3,Create Product Model,Krushna Gardhe
+3.4,User & Order Models,Krushna Gardhe
+3.5,Build Product & User Routes,Krushna Gardhe
+3.6,Postman API Testing,Aditya Bharate
+4.1,Final Testing & UI Polish,Aditya Bharate
+4.2,Documentation & Code Cleanup,Aditya Bharate
+4.3,Deployment to Production,Krushna Gardhe
